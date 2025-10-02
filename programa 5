@@ -1,0 +1,15 @@
+alumno = {
+    'nombre': 'Naomi’,
+    'matricula': '891690409-0’,
+    'edad': 16,
+    'peso': 60,
+    'telefono': '3111613146',
+    'domicilio': 'Gabriela ',
+    'carrera': 'CDIA'
+}
+
+print("Nombre del alumno:", alumno['nombre'])
+
+print("\nDatos completos del alumno:")
+for clave, valor in alumno.items():
+    print(clave + ":", valor)
